@@ -1,0 +1,7 @@
+text before<tool_call>
+<function=search>
+<parameter=query>
+q
+</parameter>
+</function>
+</tool_call>

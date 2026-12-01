@@ -1,0 +1,1 @@
+[{"role":"user","content":[{"type":"text","text":"hi"},{"type":"image","image":"asset.png"}]},{"role":"assistant","content":"yo"}]

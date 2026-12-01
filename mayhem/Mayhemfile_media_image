@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: media-image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/media-image/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_media_image
+    libfuzzer: true
+    timeout: 10

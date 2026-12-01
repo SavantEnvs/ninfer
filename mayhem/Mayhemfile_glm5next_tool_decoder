@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: glm5next-tool-decoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/glm5next-tool-decoder/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_glm5next_tool_decoder
+    libfuzzer: true
+    timeout: 10

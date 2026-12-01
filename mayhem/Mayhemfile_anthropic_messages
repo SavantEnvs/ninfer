@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: anthropic-messages
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/anthropic-messages/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_anthropic_messages
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: artifact-reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/artifact-reader/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_artifact_reader
+    libfuzzer: true
+    timeout: 10

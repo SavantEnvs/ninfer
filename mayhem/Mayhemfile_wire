@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: wire
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wire/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_wire
+    libfuzzer: true
+    timeout: 10

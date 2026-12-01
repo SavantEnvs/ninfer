@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: inkling2-block-decoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/inkling2-block-decoder/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_inkling2_block_decoder
+    libfuzzer: true
+    timeout: 10

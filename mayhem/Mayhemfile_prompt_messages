@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: prompt-messages
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/prompt-messages/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_prompt_messages
+    libfuzzer: true
+    timeout: 10

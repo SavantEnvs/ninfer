@@ -1,0 +1,1 @@
+{%- for m in messages -%}<|{{ m.role }}|>{{ m.content if m.content is string else m.content | tojson }}{%- endfor -%}{%- if add_generation_prompt %}<|assistant|>{% endif %}{{ tools | length }}{{ "%s" | format(bos_token) }}

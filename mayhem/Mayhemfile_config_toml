@@ -1,0 +1,9 @@
+project: savantenvs/ninfer
+target: config-toml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/config-toml/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/bin/fuzz_config_toml
+    libfuzzer: true
+    timeout: 10
